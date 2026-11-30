@@ -1,0 +1,14 @@
+{
+  "name": "hachmail-applications",
+  "main": "handler.mjs",
+  "compatibility_date": "2026-11-24",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "mail-api.hachile.org", "custom_domain": true }],
+  "send_email": [
+    { "name": "MAIL", "destination_address": "hejiale.ai@outlook.com" }
+  ],
+  "ratelimits": [
+    { "name": "SUBMISSIONS", "namespace_id": "18473051", "simple": { "limit": 5, "period": 60 } }
+  ]
+}

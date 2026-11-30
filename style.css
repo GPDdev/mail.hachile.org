@@ -69,6 +69,7 @@ h1 em { font: italic 1.14em/1 var(--serif); color: var(--red); }
 .application { min-width: 0; }
 form, .manual { max-width: 28rem; }
 label { display: block; margin-bottom: 10px; font-weight: 650; }
+.contact-label { margin-top: 20px; }
 .address-field {
   display: flex;
   align-items: center;
@@ -102,10 +103,14 @@ label { display: block; margin-bottom: 10px; font-weight: 650; }
   font-weight: 650;
 }
 .primary:hover { background: #2b4b60; }
+.primary:disabled { cursor: default; opacity: .72; }
 .primary:active { transform: translateY(1px); }
 .button-envelope { position: relative; width: 18px; height: 13px; border: 1.5px solid; border-radius: 2px; }
 .button-envelope::before { content: ""; position: absolute; inset: 0 0 auto; height: 8px; background: currentColor; clip-path: polygon(0 0, 50% 65%, 100% 0, 100% 20%, 50% 88%, 0 20%); }
 .send-status { margin: 9px 0 0; }
+.send-status:empty { margin: 0; }
+.send-status[data-state="success"] { color: #24523b; }
+.send-status[data-state="error"] { color: #992610; }
 .manual { margin-top: 19px; }
 .manual summary { width: fit-content; padding: 5px 3px 5px 0; color: var(--ink); font-size: .88rem; text-underline-offset: .2em; }
 .manual summary:hover { text-decoration: underline; }
