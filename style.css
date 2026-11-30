@@ -46,9 +46,9 @@ button, summary { cursor: pointer; }
   background: var(--ink);
   clip-path: polygon(0 0, 50% 67%, 100% 0, 100% 21%, 50% 90%, 0 21%);
 }
-.home-link, footer { color: var(--muted); font-size: .83rem; }
-.home-link { padding: 8px 0 8px 8px; text-decoration-thickness: 1px; }
-.home-link:hover, .manual a:hover { color: var(--red); }
+.language-link, footer { color: var(--muted); font-size: .83rem; }
+.language-link { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 10px; text-decoration-thickness: 1px; }
+.language-link:hover, .manual a:hover { color: var(--red); }
 
 main {
   display: grid;

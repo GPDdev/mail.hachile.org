@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f1">
+  <meta name="description" content="Request an @hachile.org email address and get updates about your application at an email address you already use.">
+  <title>Apply for a Hachmail address</title>
+  <link rel="canonical" href="https://mail.hachile.org/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://mail.hachile.org/">
+  <link rel="alternate" hreflang="en" href="https://mail.hachile.org/en/">
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="stylesheet" href="../style.css?v=3">
+  <script src="../apply.js?v=3" type="module"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="Hachmail home"><span class="brand-mark" aria-hidden="true"></span>Hachmail</a>
+    <a class="language-link" href="../" lang="zh-CN" hreflang="zh-CN">中文</a>
+  </header>
+
+  <main>
+    <section class="application" aria-labelledby="page-title">
+      <h1 id="page-title">Apply for a<br><em>Hachmail</em> address</h1>
+      <p class="intro">Choose an <strong>@hachile.org</strong> address and tell us where to reach you. We’ll email you when mailbox hosting is ready.</p>
+
+      <form id="application-form" hidden>
+        <label for="mail-name">Requested address</label>
+        <div class="address-field">
+          <input id="mail-name" type="text" inputmode="email" autocapitalize="none" autocomplete="off" spellcheck="false" maxlength="76" required placeholder="yourname" aria-describedby="name-hint name-error">
+          <span id="domain">@hachile.org</span>
+        </div>
+        <p id="name-hint" class="hint">For lin.chen@hachile.org, enter lin.chen.</p>
+        <p id="name-error" class="error" role="alert" hidden></p>
+        <label class="contact-label" for="contact-email">Contact email</label>
+        <div class="address-field">
+          <input id="contact-email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required placeholder="name@example.com" aria-describedby="contact-hint">
+        </div>
+        <p id="contact-hint" class="hint">Use an inbox you can check for updates about your application.</p>
+        <button class="primary" type="submit"><span class="button-envelope" aria-hidden="true"></span><span id="submit-label">Submit application</span></button>
+        <p class="send-status" id="send-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <details class="manual" id="manual">
+        <summary>Apply by email</summary>
+        <div class="manual-body">
+          <p>Send a message from your usual email account using the details below.</p>
+          <dl>
+            <dt>To</dt><dd><a id="recipient" href="mailto:hejiale.ai@outlook.com?subject=Hachmail%20mailbox%20application">hejiale.ai@outlook.com</a></dd>
+            <dt>Subject</dt><dd id="mail-subject">Hachmail mailbox application</dd>
+            <dt>Message</dt><dd id="mail-body">I’d like to apply for [name]@hachile.org. You can reach me at this email address.</dd>
+          </dl>
+          <button class="copy" id="copy-body" type="button" hidden>Copy message</button>
+          <span class="copy-status" id="copy-status" role="status"></span>
+        </div>
+      </details>
+    </section>
+
+    <figure class="preview" aria-label="Address preview">
+      <div class="register-mark top-left" aria-hidden="true"></div>
+      <div class="register-mark bottom-right" aria-hidden="true"></div>
+      <div class="back-envelope" aria-hidden="true"></div>
+      <div class="postcard">
+        <div class="card-top" aria-hidden="true">
+          <span class="printed-brand">Hachmail</span>
+          <span class="stamp"><span>@</span></span>
+          <span class="postmark"><i></i><i></i><i></i></span>
+        </div>
+        <span class="card-label">Address preview</span>
+        <div class="card-address"><span id="preview-name">yourname</span><wbr><span>@hachile.org</span></div>
+        <div class="address-rules" aria-hidden="true"></div>
+      </div>
+    </figure>
+  </main>
+
+  <footer><span>© 2026 GPDdev</span><span>mail.hachile.org</span></footer>
+</body>
+</html>
