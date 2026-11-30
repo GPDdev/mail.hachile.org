@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f1">
+  <meta name="description" content="申请自己的 @hachile.org 邮箱地址。通过常用邮箱发送申请，并接收后续开通通知。">
+  <title>Hachmail 邮箱申请</title>
+  <link rel="canonical" href="https://mail.hachile.org/">
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./apply.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="Hachmail 首页"><span class="brand-mark" aria-hidden="true"></span>Hachmail</a>
+    <a class="home-link" href="https://hachile.org/">Hachile 首页</a>
+  </header>
+
+  <main>
+    <section class="application" aria-labelledby="page-title">
+      <h1 id="page-title">申请你的<br><em>Hachmail</em> 邮箱</h1>
+      <p class="intro">选一个喜欢的 <strong>@hachile.org</strong> 地址。独立邮箱接入托管后，我们会通过你的发件邮箱联系你。</p>
+
+      <form id="application-form" hidden>
+        <label for="mail-name">想申请的地址</label>
+        <div class="address-field">
+          <input id="mail-name" type="text" inputmode="email" autocapitalize="none" autocomplete="off" spellcheck="false" maxlength="76" required placeholder="你的邮箱名" aria-describedby="name-hint name-error">
+          <span id="domain">@hachile.org</span>
+        </div>
+        <p id="name-hint" class="hint">例如 lin.chen，右侧域名已填好。</p>
+        <p id="name-error" class="error" role="alert" hidden></p>
+        <button class="primary" type="submit"><span class="button-envelope" aria-hidden="true"></span>打开申请邮件</button>
+        <p class="send-status" id="send-status" role="status">在你的邮件应用中点「发送」，申请才会寄出。</p>
+      </form>
+
+      <details class="manual" id="manual">
+        <summary>手动发送申请</summary>
+        <div class="manual-body">
+          <p>使用网页版邮箱时，可以新建邮件，填写以下内容。</p>
+          <dl>
+            <dt>收件人</dt><dd><a id="recipient" href="mailto:hejiale.ai@outlook.com?subject=Hachmail%20%E9%82%AE%E7%AE%B1%E7%94%B3%E8%AF%B7">hejiale.ai@outlook.com</a></dd>
+            <dt>主题</dt><dd id="mail-subject">Hachmail 邮箱申请</dd>
+            <dt>正文</dt><dd id="mail-body">我想申请 [邮箱名]@hachile.org。请通过此邮箱联系我。</dd>
+          </dl>
+          <button class="copy" id="copy-body" type="button" hidden>复制正文</button>
+          <span class="copy-status" id="copy-status" role="status"></span>
+        </div>
+      </details>
+    </section>
+
+    <figure class="preview" aria-label="申请地址预览">
+      <div class="register-mark top-left" aria-hidden="true"></div>
+      <div class="register-mark bottom-right" aria-hidden="true"></div>
+      <div class="back-envelope" aria-hidden="true"></div>
+      <div class="postcard">
+        <div class="card-top" aria-hidden="true">
+          <span class="printed-brand">Hachmail</span>
+          <span class="stamp"><span>@</span></span>
+          <span class="postmark"><i></i><i></i><i></i></span>
+        </div>
+        <span class="card-label">申请地址预览</span>
+        <div class="card-address"><span id="preview-name">yourname</span><wbr><span>@hachile.org</span></div>
+        <div class="address-rules" aria-hidden="true"></div>
+      </div>
+    </figure>
+  </main>
+
+  <footer><span>© 2026 GPDdev</span><span>mail.hachile.org</span></footer>
+</body>
+</html>
